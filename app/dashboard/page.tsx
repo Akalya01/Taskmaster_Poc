@@ -179,7 +179,7 @@ export default function Dashboard() {
                 ))}
                 {tasks.length === 0 && (
                   <div className="text-center py-20 bg-slate-50/50 rounded-[2rem] border border-dashed border-slate-200">
-                    <p className="text-slate-400 font-bold italic">No tasks found. Start by creating one!</p>
+                    <p className="text-slate-400 font-bold italic">No tasks found. Start by creating one!..</p>
                   </div>
                 )}
               </div>
